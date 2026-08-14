@@ -1,0 +1,18 @@
+{
+  "scope": "mathematical 3D phantoms only; no medical or challenge images",
+  "seed": 20260814,
+  "phantom_volumes": 72,
+  "shape": [
+    32,
+    32,
+    32
+  ],
+  "held_out_imaging_completion_rate": 1.0,
+  "mean_held_out_nrmse": 0.005380177315726368,
+  "kvp_wasserstein_variability_reduction_pct": 88.96756489492492,
+  "radiomic_proxy_ccc_by_noise_hu": {
+    "5": 0.9998802515265779,
+    "10": 0.9985567278886927,
+    "20": 0.9881390845098158
+  }
+}
