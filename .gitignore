@@ -1,0 +1,9 @@
+*.dcm
+__pycache__/
+.venv/
+.pytest_cache/
+qa_*/
+*.docx
+*.pdf
+*.png
+*.csv
