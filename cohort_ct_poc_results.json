@@ -1,0 +1,30 @@
+{
+  "scope": "simulated-data technical proof of concept; no patient or challenge data",
+  "seed": 20260814,
+  "reference_n": 1088,
+  "training_n": 870,
+  "holdout_n": 218,
+  "ks": {
+    "age": 0.04726299694189602,
+    "tumour_mm": 0.05574770642201835,
+    "glcm_entropy": 0.0691269113149847
+  },
+  "ks_pass_rate_le_0_10": 1.0,
+  "categorical_max_prevalence_difference": {
+    "sex": 0.0003241590214068113,
+    "tumour_location": 0.023675840978593266,
+    "stage": 0.008337920489296602,
+    "smoking": 0.00014678899082570807,
+    "kvp": 0.06309633027522937
+  },
+  "categorical_pass_rate_le_0_05": 0.8,
+  "imbalance_ratio_before": 3.3333333333333335,
+  "imbalance_ratio_after": 1.0,
+  "imbalance_reduction_pct": 70.0,
+  "masked_stage_accuracy": 0.663594470046083,
+  "tumour_size_mae_mm": 5.909273378940993,
+  "mae_improvement_vs_median_pct": 37.353558142421576,
+  "radiomic_wasserstein_before": 0.1282796848532156,
+  "radiomic_wasserstein_after": 0.009689973144948676,
+  "harmonisation_variability_reduction_pct": 92.4462137897856
+}
