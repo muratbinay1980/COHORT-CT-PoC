@@ -1,0 +1,23 @@
+{
+  "scope": "public real CT DICOM ingestion test; not thoracic-cancer validation",
+  "source_repository": "pydicom/pydicom-data",
+  "source_file": "data_store/data/eCT_Supplemental.dcm",
+  "source_url": "https://raw.githubusercontent.com/pydicom/pydicom-data/master/data_store/data/eCT_Supplemental.dcm",
+  "repository_license": "MIT",
+  "redistributed": false,
+  "sha256": "0a4c3aa02d1b0b4826daa5ffe85ef13be83c1433842a9a98b901e075136dd86f",
+  "frames": 2,
+  "rows": 512,
+  "columns": 512,
+  "bits_allocated": 16,
+  "pixel_representation": 0,
+  "rescale_slope": 1.0,
+  "rescale_intercept": -1024.0,
+  "hu_min": -1024.0,
+  "hu_max": 172.0,
+  "mean_feature_ccc_by_noise_hu": {
+    "5": 0.9998760613700374,
+    "10": 0.9998581218152226,
+    "20": 0.999798614184872
+  }
+}
